@@ -11,6 +11,10 @@ import {
   UsersRound,
 } from "lucide-react";
 import { InquiryForm } from "@/components/inquiry-form";
+import {
+  HospitalPartnersPreview,
+  OrganizationsSection,
+} from "@/components/organizations-section";
 import { PageImage } from "@/components/page-image";
 import { createPageMetadata } from "@/config/seo";
 import { site } from "@/config/site";
@@ -86,6 +90,7 @@ export default function Home() {
       <section className="hero">
         <div className="container hero__grid">
           <div className="hero__copy">
+            <HospitalPartnersPreview />
             <div className="hero__eyebrow">
               <span className="hero__eyebrow-dot" />
               Serving all Telangana · rooted in Medchal
@@ -199,6 +204,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <OrganizationsSection />
 
       <section className="section section--navy trust-section">
         <div className="container trust-layout">

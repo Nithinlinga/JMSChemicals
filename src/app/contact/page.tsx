@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Handshake, Mail, MapPin, Phone } from "lucide-react";
 import { InquiryForm } from "@/components/inquiry-form";
 import { createPageMetadata } from "@/config/seo";
 import { getWhatsAppLink, site } from "@/config/site";
@@ -81,6 +81,29 @@ export default function ContactPage() {
                 <p>{site.address}</p>
               </div>
             </div>
+            <section
+              className="contact-detail brand-contact"
+              id="brand-collaborations"
+              aria-labelledby="brand-collaborations-heading"
+            >
+              <span className="contact-detail__icon">
+                <Handshake size={18} aria-hidden="true" />
+              </span>
+              <div>
+                <h3 id="brand-collaborations-heading">Brand features and collaborations</h3>
+                <p>Tell us about your organization and what you’d like us to feature.</p>
+                <div className="brand-contact__links">
+                  <a href={`mailto:${site.email}?subject=JMS%20brand%20feature%20inquiry`}>Email JMS</a>
+                  <a
+                    href={getWhatsAppLink("Hello JMS, I would like to discuss a brand feature or collaboration.")}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    WhatsApp JMS
+                  </a>
+                </div>
+              </div>
+            </section>
             <div className="contact-map">
               <iframe
                 title="Map showing JMS in Gundla Pochampally, Medchal"
