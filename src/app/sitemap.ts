@@ -3,6 +3,7 @@ import { site } from "@/config/site";
 
 const paths = [
   "/",
+  "/manpower",
   "/housekeeping",
   "/security",
   "/chemicals",

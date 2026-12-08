@@ -48,7 +48,7 @@ export default function OpenGraphImage() {
             Quality people. Quality chemicals. Trusted service.
           </div>
           <div style={{ fontSize: 25, color: "#526278" }}>
-            Housekeeping · Security · Cleaning Chemicals · Medical Uniforms
+            Manpower · Housekeeping · Security · Chemicals · Medical Uniforms
           </div>
         </div>
         <div

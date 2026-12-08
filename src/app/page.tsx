@@ -21,23 +21,31 @@ import { site } from "@/config/site";
 
 export const metadata = {
   ...createPageMetadata(
-    "B2B Facility Services Across Telangana",
-    "JMS provides housekeeping, security, cleaning chemicals and medical uniforms for businesses and institutions across Telangana, with a focus on Medchal, Hyderabad and Secunderabad.",
+    "Manpower Services in Hyderabad & Medchal",
+    "Jamuna Manpower Services supplies security guards, supervisors, housekeeping staff and facility support for offices, hospitals, factories and apartments across Telangana.",
     "/",
   ),
   title: {
-    absolute: "B2B Facility Services Across Telangana | JMS",
+    absolute: "Manpower Services in Hyderabad & Medchal | JMS",
   },
 };
 
 const services = [
+  {
+    title: "Manpower Services",
+    href: "/manpower",
+    description:
+      "Contract staff for security, housekeeping and site support requirements.",
+    icon: UsersRound,
+    number: "01",
+  },
   {
     title: "Housekeeping Services",
     href: "/housekeeping",
     description:
       "Trained teams and dependable daily cleaning for offices, hospitals and institutions.",
     icon: Sparkles,
-    number: "01",
+    number: "02",
   },
   {
     title: "Security Services",
@@ -45,7 +53,7 @@ const services = [
     description:
       "Disciplined security personnel and support for corporate, industrial and institutional sites.",
     icon: ShieldCheck,
-    number: "02",
+    number: "03",
   },
   {
     title: "Cleaning Chemicals",
@@ -53,7 +61,7 @@ const services = [
     description:
       "Purpose-matched cleaning and hygiene products for hospitality and institutional use.",
     icon: FlaskConical,
-    number: "03",
+    number: "04",
     badge: "Online ordering coming soon",
   },
   {
@@ -62,24 +70,24 @@ const services = [
     description:
       "Comfortable healthcare apparel with custom colours, sizing and branding options.",
     icon: HeartPulse,
-    number: "04",
+    number: "05",
   },
 ];
 
 const trustItems = [
   {
-    title: "Quality products",
-    description: "Thoughtful products for everyday professional use.",
+    title: "Workplace supplies",
+    description: "Cleaning products and medical uniforms for business needs.",
     icon: BadgeCheck,
   },
   {
-    title: "Trained team",
-    description: "Experienced people focused on dependable service.",
+    title: "Staffing support",
+    description: "Security, housekeeping and site support enquiries.",
     icon: UsersRound,
   },
   {
-    title: "Reliable service",
-    description: "Timely support shaped around your operating needs.",
+    title: "Local coordination",
+    description: "Discuss site location, roles and schedules with the JMS team.",
     icon: BriefcaseBusiness,
   },
 ];
@@ -98,7 +106,7 @@ export default function Home() {
             <h1>
               Jamuna Manpower
               <br />
-              Services &amp; <span>Chemicals</span>
+              <span>Services</span>
             </h1>
             <p className="hero__tagline">{site.tagline}</p>
             <p className="hero__description">
@@ -150,7 +158,7 @@ export default function Home() {
               </div>
             </div>
             <div className="hero-showcase__badge">
-              <span>4</span>
+              <span>5</span>
               <small>core<br />solutions</small>
             </div>
             <div className="hero-showcase__service">
@@ -199,7 +207,7 @@ export default function Home() {
                     <span className="service-card__badge">{service.badge}</span>
                   )}
                   <span className="service-card__link">
-                    Explore service <ArrowRight size={16} aria-hidden="true" />
+                    {service.title} <ArrowRight size={16} aria-hidden="true" />
                   </span>
                 </Link>
               );

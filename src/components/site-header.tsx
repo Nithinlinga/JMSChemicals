@@ -7,6 +7,7 @@ import { getWhatsAppLink, site } from "@/config/site";
 
 const links = [
   { label: "Home", href: "/" },
+  { label: "Manpower", href: "/manpower" },
   { label: "Housekeeping", href: "/housekeeping" },
   { label: "Security", href: "/security" },
   { label: "Cleaning Chemicals", href: "/chemicals" },
@@ -45,7 +46,7 @@ export function SiteHeader() {
         <Link
           className="brand"
           href="/"
-          aria-label="Jamuna Manpower Services & Chemicals home"
+          aria-label="Jamuna Manpower Services home"
           onClick={() => setMenuOpen(false)}
         >
           <span className="brand__symbol" aria-hidden="true">
