@@ -13,6 +13,7 @@ type Inquiry = {
 };
 
 const serviceOptions = [
+  "Manpower Services",
   "Housekeeping Services",
   "Security Services",
   "Cleaning Chemicals",

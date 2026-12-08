@@ -1289,6 +1289,58 @@ textarea:focus-visible {
   line-height: 1.55;
 }
 
+.service-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.service-detail-card {
+  padding: 26px;
+  border: 1px solid #e8edf1;
+  border-radius: 12px;
+  background: white;
+}
+
+.service-detail-card h2 {
+  margin: 0 0 12px;
+  color: var(--navy);
+  font-size: 19px;
+  line-height: 1.35;
+}
+
+.service-detail-card p {
+  margin: 0 0 12px;
+  color: #526278;
+}
+
+.service-detail-card p:last-child {
+  margin-bottom: 0;
+}
+
+.service-faq-list {
+  display: grid;
+  gap: 10px;
+}
+
+.service-faq {
+  padding: 18px 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: white;
+}
+
+.service-faq summary {
+  color: var(--navy);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.service-faq p {
+  margin: 12px 0 0;
+  color: #526278;
+}
+
 .check-icon {
   display: grid;
   width: 24px;
@@ -2092,6 +2144,10 @@ textarea:focus-visible {
   .services-grid,
   .uniform-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .service-detail-grid {
+    grid-template-columns: 1fr;
   }
 
   .chemical-grid {
