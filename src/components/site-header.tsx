@@ -11,6 +11,7 @@ const links = [
   { label: "Security", href: "/security" },
   { label: "Cleaning Chemicals", href: "/chemicals" },
   { label: "Medical Uniforms", href: "/medical-uniforms" },
+  { label: "Create Quotation", href: "/quotation" },
   { label: "Contact", href: "/contact" },
 ];
 

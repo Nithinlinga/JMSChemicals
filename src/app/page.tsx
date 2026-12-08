@@ -111,6 +111,9 @@ export default function Home() {
               <Link className="button button--primary" href="#inquiry">
                 Get a B2B quote <ArrowRight size={17} aria-hidden="true" />
               </Link>
+              <Link className="button button--outline" href="/quotation">
+                Create a manpower quotation
+              </Link>
               <a
                 className="button button--outline"
                 href={`https://wa.me/${site.contacts[0].whatsapp}?text=${encodeURIComponent("Hello JMS, I would like to discuss a business requirement.")}`}
