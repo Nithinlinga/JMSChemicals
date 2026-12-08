@@ -2605,3 +2605,945 @@ textarea:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+.quotation-page {
+  min-height: 100vh;
+  padding: 48px 0 70px;
+  background:
+    radial-gradient(ellipse at 12% 0%, rgb(59 135 62 / 8%), transparent 32%),
+    #f4f7fa;
+}
+
+.quotation-container {
+  max-width: 1440px;
+}
+
+.quotation-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.quotation-heading h1 {
+  margin: 3px 0 5px;
+  color: var(--navy);
+  font-size: clamp(29px, 3.4vw, 42px);
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.quotation-heading > div > p:last-child {
+  max-width: 600px;
+  margin: 0;
+  color: var(--muted);
+}
+
+.quotation-category-link {
+  display: inline-flex;
+  margin-top: 11px;
+  color: var(--green-dark);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.quotation-download {
+  flex: 0 0 auto;
+  gap: 9px;
+}
+
+.quotation-download:disabled,
+.quotation-preview__toolbar button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.quotation-download--mobile {
+  display: none;
+}
+
+.quotation-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(420px, 0.92fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.quotation-editor,
+.quotation-preview {
+  min-width: 0;
+  border: 1px solid #e5eaf0;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 12px 35px rgb(22 46 79 / 7%);
+}
+
+.quotation-editor {
+  padding: 26px;
+}
+
+.quotation-card-heading h2,
+.quotation-table-heading h3 {
+  margin: 2px 0 0;
+  color: var(--navy);
+  font-size: 19px;
+  letter-spacing: -0.025em;
+}
+
+.quotation-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 21px;
+}
+
+.quotation-field {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  color: #40516a;
+  font-size: 12px;
+  font-weight: 680;
+}
+
+.quotation-field--full {
+  grid-column: 1 / -1;
+}
+
+.quotation-field input,
+.quotation-field textarea,
+.quotation-edit-table input {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #dce3eb;
+  border-radius: 8px;
+  color: var(--ink);
+  background: white;
+  font-size: 13px;
+  font-weight: 450;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.quotation-field input,
+.quotation-field textarea {
+  padding: 10px 11px;
+}
+
+.quotation-field textarea {
+  resize: vertical;
+}
+
+.quotation-field input:focus,
+.quotation-field textarea:focus,
+.quotation-edit-table input:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgb(59 135 62 / 10%);
+  outline: 0;
+}
+
+.quotation-table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 29px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.quotation-add-row {
+  min-height: 38px;
+  gap: 6px;
+  padding: 0 12px;
+  color: var(--navy);
+  font-size: 12px;
+}
+
+.quotation-table-scroll,
+.quotation-preview__table-scroll {
+  overflow-x: auto;
+}
+
+.quotation-edit-table,
+.quotation-preview-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.quotation-edit-table {
+  min-width: 720px;
+  margin-top: 9px;
+}
+
+.quotation-edit-table th {
+  padding: 9px 7px;
+  color: #66758a;
+  font-size: 10px;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.quotation-edit-table td {
+  padding: 5px 4px;
+  border-top: 1px solid #edf1f5;
+}
+
+.quotation-edit-table td input {
+  min-height: 37px;
+  padding: 7px 8px;
+  font-size: 11px;
+}
+
+.quotation-edit-table td:nth-child(4) input {
+  min-width: 54px;
+}
+
+.quotation-edit-table td:nth-child(5) input {
+  min-width: 95px;
+}
+
+.quotation-edit-table th:last-child,
+.quotation-edit-table td:last-child {
+  width: 34px;
+  padding-inline: 2px;
+}
+
+.quotation-remove-row {
+  display: grid;
+  width: 32px;
+  height: 34px;
+  place-items: center;
+  border: 0;
+  border-radius: 7px;
+  color: #9c4a4a;
+  background: transparent;
+  cursor: pointer;
+}
+
+.quotation-remove-row:hover {
+  background: #fff1f1;
+}
+
+.quotation-fields--footer {
+  align-items: end;
+  margin-top: 20px;
+}
+
+.quotation-message {
+  margin: 15px 0 0;
+  padding: 10px 12px;
+  border: 1px solid #d9e8dc;
+  border-radius: 8px;
+  color: #275d31;
+  background: #f3faf4;
+  font-size: 12px;
+}
+
+.quotation-preview {
+  position: sticky;
+  top: 18px;
+  overflow: hidden;
+}
+
+.quotation-preview__toolbar {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 16px;
+  border-bottom: 1px solid #e7ecf2;
+  color: #526179;
+  background: #fbfcfe;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.quotation-preview__toolbar > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.quotation-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #3b873e;
+  box-shadow: 0 0 0 3px rgb(59 135 62 / 12%);
+}
+
+.quotation-preview__toolbar button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 6px;
+  color: var(--navy);
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.quotation-preview__toolbar button:hover {
+  background: #edf2f8;
+}
+
+.quotation-document {
+  margin: 17px;
+  border: 1px solid #e7ebf0;
+  background: white;
+  color: #243248;
+  font-family: Arial, "Helvetica Neue", sans-serif;
+}
+
+.quotation-document__header {
+  padding: 19px 20px 16px;
+  color: white;
+  background: #1e3a6d;
+}
+
+.quotation-document__header > strong {
+  display: block;
+  font-size: 16px;
+  letter-spacing: 0.025em;
+}
+
+.quotation-document__header > span {
+  display: block;
+  margin-top: 2px;
+  font-size: 10px;
+}
+
+.quotation-document__header p {
+  margin: 8px 0 0;
+  font-size: 9px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.quotation-document__header p + p {
+  margin-top: 2px;
+}
+
+.quotation-document__body {
+  padding: 22px 20px 24px;
+}
+
+.quotation-document__title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.quotation-document__title > div:first-child > span,
+.quotation-document__date > span,
+.quotation-document__recipient > span {
+  display: block;
+  color: #64748b;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.065em;
+  text-transform: uppercase;
+}
+
+.quotation-document__title h2 {
+  margin: 3px 0 0;
+  color: #1e3a6d;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.quotation-document__date {
+  min-width: 98px;
+  text-align: right;
+}
+
+.quotation-document__date strong,
+.quotation-document__recipient > strong {
+  display: block;
+  margin-top: 3px;
+  color: #243248;
+  font-size: 11px;
+}
+
+.quotation-document__recipient {
+  margin-top: 17px;
+}
+
+.quotation-document__recipient p {
+  margin: 2px 0 0;
+  color: #526179;
+  font-size: 10px;
+  white-space: pre-line;
+}
+
+.quotation-document__subject,
+.quotation-document__intro {
+  margin: 13px 0 0;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.quotation-document__intro {
+  margin-top: 9px;
+  color: #526179;
+}
+
+.quotation-preview-table {
+  min-width: 530px;
+  margin-top: 18px;
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+.quotation-preview-table th {
+  padding: 8px 6px;
+  color: white;
+  background: #1e3a6d;
+  font-size: 8px;
+  font-weight: 700;
+  text-align: left;
+  vertical-align: bottom;
+}
+
+.quotation-preview-table td {
+  padding: 7px 6px;
+  border-bottom: 1px solid #dce3eb;
+  background: #f5f7fa;
+  vertical-align: top;
+}
+
+.quotation-preview-table tbody tr:nth-child(even) td {
+  background: #e9edf2;
+}
+
+.quotation-preview-table th:first-child,
+.quotation-preview-table td:first-child,
+.quotation-preview-table th:nth-child(4),
+.quotation-preview-table td:nth-child(4) {
+  text-align: right;
+}
+
+.quotation-preview-table td:nth-child(2) strong,
+.quotation-preview-table td:nth-child(2) span {
+  display: block;
+}
+
+.quotation-preview-table td:nth-child(2) span {
+  margin-top: 2px;
+  color: #64748b;
+  font-size: 8px;
+}
+
+.quotation-preview-table__empty {
+  color: #64748b;
+  text-align: center;
+}
+
+.quotation-document__note {
+  margin: 20px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid #e2e8f0;
+  color: #46566d;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.quotation-document__footer {
+  padding: 9px 20px;
+  border-top: 1px solid #e7ebf0;
+  color: #64748b;
+  font-size: 8px;
+  text-align: center;
+}
+
+.chemical-quotation-page {
+  min-height: 100vh;
+  padding: 32px 0 70px;
+  background: #f4f7fa;
+}
+
+.chemical-quotation-container {
+  max-width: 1180px;
+}
+
+.chemical-quotation-switch {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 24px;
+  color: #56657a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.chemical-quotation-switch a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.chemical-quotation-switch [aria-current="page"] {
+  color: var(--green-dark);
+}
+
+.chemical-quotation-company {
+  margin: 0 auto 30px;
+  color: #111827;
+  text-align: center;
+}
+
+.chemical-quotation-company h1 {
+  margin: 0;
+  font-size: clamp(20px, 2.4vw, 27px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.chemical-quotation-company p {
+  margin: 3px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.chemical-quotation-company .chemical-quotation-company__tagline {
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.chemical-quotation-card {
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 14px 36px rgb(22 46 79 / 7%);
+}
+
+.chemical-quotation-heading,
+.chemical-quotation-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.chemical-quotation-heading h2 {
+  margin: 2px 0 0;
+  color: var(--navy);
+  font-size: 22px;
+  letter-spacing: -0.025em;
+}
+
+.chemical-quotation-actions {
+  flex: 0 0 auto;
+}
+
+.chemical-quotation-actions .button {
+  gap: 7px;
+  font-size: 12px;
+}
+
+.chemical-quotation-help {
+  margin: 14px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.chemical-quotation-table-scroll {
+  overflow-x: auto;
+}
+
+.chemical-quotation-table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  color: #111827;
+  line-height: 1.4;
+}
+
+.chemical-quotation-table th,
+.chemical-quotation-table td {
+  border: 1px solid white;
+}
+
+.chemical-quotation-table thead th {
+  padding: 10px 9px;
+  color: #111827;
+  background: #c7d0d9;
+  font-size: 14px;
+  font-weight: 750;
+  text-align: left;
+}
+
+.chemical-quotation-table tbody tr:not(.chemical-quotation-table__grand-total) td {
+  padding: 5px 7px;
+  background: #e3e7ec;
+}
+
+.chemical-quotation-table tbody tr:nth-child(even):not(.chemical-quotation-table__grand-total) td {
+  background: #cbd2da;
+}
+
+.chemical-quotation-table tbody td:first-child {
+  width: 70px;
+}
+
+.chemical-quotation-table tbody td:nth-child(3) {
+  width: 86px;
+}
+
+.chemical-quotation-table tbody td:nth-child(4),
+.chemical-quotation-table tbody td:nth-child(5) {
+  width: 190px;
+}
+
+.chemical-quotation-table input {
+  width: 100%;
+  min-width: 0;
+  min-height: 34px;
+  padding: 5px 6px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  color: inherit;
+  background: transparent;
+  font-size: 14px;
+}
+
+.chemical-quotation-table input:focus {
+  border-color: var(--navy);
+  background: white;
+  outline: 2px solid rgb(30 58 109 / 15%);
+}
+
+.chemical-quotation-money-input {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.chemical-quotation-money-input > span {
+  flex: 0 0 auto;
+  padding-left: 5px;
+  font-size: 14px;
+}
+
+.chemical-quotation-table tbody td:first-child {
+  position: relative;
+}
+
+.chemical-quotation-remove {
+  position: absolute;
+  top: 50%;
+  right: 2px;
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  transform: translateY(-50%);
+  border: 0;
+  border-radius: 5px;
+  color: #934343;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 120ms ease, background 120ms ease;
+}
+
+.chemical-quotation-table tbody tr:hover .chemical-quotation-remove,
+.chemical-quotation-remove:focus-visible {
+  opacity: 1;
+}
+
+.chemical-quotation-remove:hover {
+  background: rgb(255 255 255 / 70%);
+}
+
+.chemical-quotation-table__grand-total td,
+.chemical-quotation-table__grand-total th {
+  padding: 10px 9px;
+  background: #d7dce2;
+  font-weight: 800;
+}
+
+.chemical-quotation-table__grand-total th {
+  text-align: left;
+}
+
+.chemical-quotation-table__grand-total td:last-child {
+  white-space: nowrap;
+}
+
+.chemical-quotation-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.chemical-quotation-footer .button {
+  flex: 0 0 auto;
+  gap: 8px;
+}
+
+.chemical-quotation-footer .quotation-message {
+  margin: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 1100px) {
+  .quotation-workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .quotation-preview {
+    position: static;
+  }
+
+  .quotation-document {
+    max-width: 760px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 760px) {
+  .quotation-page {
+    padding: 30px 0 46px;
+  }
+
+  .quotation-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+
+  .quotation-heading h1 {
+    font-size: 31px;
+  }
+
+  .quotation-download:not(.quotation-download--mobile) {
+    display: none;
+  }
+
+  .quotation-download--mobile {
+    display: inline-flex;
+    margin-top: 18px;
+  }
+
+  .quotation-editor {
+    padding: 19px 15px;
+  }
+
+  .quotation-fields {
+    gap: 13px 10px;
+  }
+
+  .quotation-table-heading {
+    align-items: flex-end;
+  }
+
+  .quotation-document {
+    margin: 10px;
+  }
+
+  .quotation-document__header {
+    padding: 16px;
+  }
+
+  .quotation-document__body {
+    padding: 17px 14px 20px;
+  }
+
+  .quotation-document__title h2 {
+    font-size: 14px;
+  }
+
+  .chemical-quotation-page {
+    padding: 25px 0 45px;
+  }
+
+  .chemical-quotation-company {
+    margin-bottom: 20px;
+  }
+
+  .chemical-quotation-company p {
+    font-size: 11px;
+  }
+
+  .chemical-quotation-company .chemical-quotation-company__tagline {
+    font-size: 13px;
+  }
+
+  .chemical-quotation-card {
+    padding: 16px 12px;
+  }
+
+  .chemical-quotation-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .chemical-quotation-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .chemical-quotation-actions .button {
+    padding-inline: 10px;
+  }
+
+  .chemical-quotation-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .chemical-quotation-footer .button {
+    align-self: flex-start;
+  }
+}
+
+@media print {
+  body {
+    padding: 0 !important;
+    color: #243248;
+    background: white;
+  }
+
+  .site-header,
+  .site-footer,
+  .whatsapp-widget,
+  .sticky-contact-bar,
+  .quotation-heading,
+  .quotation-editor,
+  .quotation-preview__toolbar,
+  .chemical-quotation-switch,
+  .chemical-quotation-heading,
+  .chemical-quotation-help,
+  .chemical-quotation-footer,
+  .chemical-quotation-remove {
+    display: none !important;
+  }
+
+  .quotation-page {
+    min-height: 0;
+    padding: 0;
+    background: white;
+  }
+
+  .quotation-container,
+  .quotation-workspace {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+
+  .quotation-preview {
+    position: static;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .quotation-document {
+    max-width: none;
+    margin: 0;
+    border: 0;
+  }
+
+  .quotation-preview__table-scroll {
+    overflow: visible;
+  }
+
+  .quotation-preview-table {
+    min-width: 0;
+  }
+
+  .quotation-preview-table th,
+  .quotation-document__header {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .quotation-preview-table tr {
+    break-inside: avoid;
+  }
+
+  .chemical-quotation-page {
+    min-height: 0;
+    padding: 0;
+    background: white;
+  }
+
+  .chemical-quotation-container {
+    width: 100%;
+    max-width: none;
+  }
+
+  .chemical-quotation-company {
+    margin-bottom: 35px;
+  }
+
+  .chemical-quotation-company p {
+    font-size: 10pt;
+  }
+
+  .chemical-quotation-company .chemical-quotation-company__tagline {
+    font-size: 11pt;
+  }
+
+  .chemical-quotation-card {
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+  }
+
+  .chemical-quotation-table-scroll {
+    overflow: visible;
+  }
+
+  .chemical-quotation-table {
+    min-width: 0;
+  }
+
+  .chemical-quotation-table input {
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    font-size: 10pt;
+  }
+
+  .chemical-quotation-money-input > span {
+    padding: 0;
+  }
+
+  .chemical-quotation-table thead th,
+  .chemical-quotation-table tbody tr td,
+  .chemical-quotation-table__grand-total td,
+  .chemical-quotation-table__grand-total th {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .chemical-quotation-table tbody tr {
+    break-inside: avoid;
+  }
+}
