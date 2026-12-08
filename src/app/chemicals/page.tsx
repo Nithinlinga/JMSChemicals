@@ -6,47 +6,77 @@ import {
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
+import { FaqSection } from "@/components/faq-section";
 import { InquiryForm } from "@/components/inquiry-form";
 import { PageImage } from "@/components/page-image";
 import { createPageMetadata } from "@/config/seo";
 import { getWhatsAppLink } from "@/config/site";
 
 export const metadata = createPageMetadata(
-  "Cleaning Chemicals Supplier in Telangana | Medchal",
-  "Institutional and hospitality-grade cleaning chemicals available across Telangana, with a primary focus on Medchal, Hyderabad and Secunderabad. Bulk enquiries welcome.",
+  "Cleaning Chemicals Supplier in Hyderabad & Medchal",
+  "Bulk cleaning chemicals and housekeeping supplies in Hyderabad, Medchal and across Telangana. Enquire about phenyl, toilet cleaners, air fresheners and brooms.",
   "/chemicals",
 );
 
 const categories = [
   {
-    name: "Acidic",
-    description: "Heavy-duty descaling and washroom mineral deposit removal.",
+    name: "Phenyl and floor cleaners",
+    description: "Ask about floor-cleaning products for commercial and institutional use.",
     color: "orange",
     icon: Droplets,
   },
   {
-    name: "Alkaline",
-    description: "Degreasing and tough organic stain removal.",
+    name: "Toilet cleaners",
+    description: "Enquire about Harpic and other washroom-cleaning products.",
     color: "green",
     icon: Sparkles,
   },
   {
-    name: "Neutral",
-    description: "Daily, gentle floor and multi-surface cleaning.",
+    name: "Acid cleaners",
+    description: "Ask about acid-based products for suitable cleaning tasks.",
     color: "blue",
     icon: Droplets,
   },
   {
-    name: "Solvent-Based",
-    description: "Specialized spot, adhesive and oil-based stain treatment.",
+    name: "Air fresheners and fragrances",
+    description: "Scent and freshness products for business premises.",
     color: "red",
+    icon: Sparkles,
+  },
+  {
+    name: "Brooms and cleaning tools",
+    description: "Enquire about ceiling brooms, broomsticks and other cleaning materials.",
+    color: "navy",
     icon: FlaskConical,
   },
   {
-    name: "Sanitizers & Disinfectants",
-    description: "Hygiene and germ-protection solutions for institutions.",
-    color: "navy",
+    name: "Disinfectants",
+    description: "Cleaning and hygiene products for institutions and workplaces.",
+    color: "green",
     icon: ShieldCheck,
+  },
+];
+
+const faqs = [
+  {
+    question: "Can I enquire about bulk cleaning supplies?",
+    answer:
+      "Yes. Cleaning products are available on demand for bulk supply. Share the products and quantities you need, along with your site location, and JMS can discuss rates.",
+  },
+  {
+    question: "Do you supply phenyl, Harpic and toilet cleaners?",
+    answer:
+      "These are among the cleaning products customers can enquire about. Contact JMS to confirm current availability and pricing.",
+  },
+  {
+    question: "Can I request brooms and other cleaning materials?",
+    answer:
+      "Yes. Enquiries can include ceiling brooms, broomsticks and other housekeeping materials as well as cleaning chemicals.",
+  },
+  {
+    question: "Which areas do you serve?",
+    answer:
+      "JMS serves businesses across Telangana, with a focus on Medchal, Kompally, Hyderabad and Secunderabad.",
   },
 ];
 
@@ -56,10 +86,10 @@ export default function ChemicalsPage() {
       <section className="service-hero">
         <div className="container service-hero__grid">
           <div className="service-hero__copy">
-            <p className="eyebrow">Cleaning chemicals</p>
-            <h1>Clean with care. Choose with confidence.</h1>
+            <p className="eyebrow">Cleaning chemicals supplier in Hyderabad</p>
+            <h1>Cleaning chemicals and housekeeping supplies.</h1>
             <p className="service-hero__subtitle">
-              Essential housekeeping chemicals for professional spaces.
+              Bulk cleaning products for hospitals, offices and institutions.
             </p>
             <blockquote className="chemical-quote">
               “In housekeeping, we don&apos;t just clean — we understand what
@@ -89,10 +119,10 @@ export default function ChemicalsPage() {
         <div className="container">
           <div className="section-heading section-heading--center">
             <p className="eyebrow">Purpose-matched solutions</p>
-            <h2>Five categories for professional cleaning.</h2>
+            <h2>Cleaning products for workplace and institutional use.</h2>
             <p>
-              Choose products to suit the surface, soil and hygiene standards
-              of your workplace.
+              Enquire about product availability and bulk rates for your site
+              in Hyderabad, Medchal or elsewhere in Telangana.
             </p>
           </div>
           <div className="chemical-grid">
@@ -114,6 +144,11 @@ export default function ChemicalsPage() {
           </div>
         </div>
       </section>
+
+      <FaqSection
+        title="Cleaning chemical and housekeeping supply questions."
+        faqs={faqs}
+      />
 
       <section className="section section--tint">
         <div className="container benefits-row">

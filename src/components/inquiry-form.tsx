@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle2, LoaderCircle } from "lucide-react";
 import { site } from "@/config/site";
 
 const serviceOptions = [
+  "Manpower Services",
   "Housekeeping Services",
   "Security Services",
   "Cleaning Chemicals",

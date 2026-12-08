@@ -6,15 +6,17 @@ type Contact = {
 };
 
 export const site = {
-  name: "Jamuna Manpower Services & Chemicals",
+  name: "Jamuna Manpower Services",
   shortName: "JMS",
   tagline: "Quality People. Quality Chemicals. Trusted Service.",
-  domain: "https://jmschemicals.vercel.app",
+  domain: (
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://jmschemicals.vercel.app"
+  ).replace(/\/+$/, ""),
   email: "nagesh.lenga@gmail.com",
   address:
     "H.No. 3-4, Gundla Pochampally, Medchal Dist., Telangana - 500 014",
   areaLabel:
-    "Serving all Telangana · Focused on Medchal, Hyderabad & Secunderabad",
+    "Serving Telangana · Focused on Medchal, Kompally, Hyderabad & Secunderabad",
   serviceAreas: [
     "Medchal",
     "Gundla Pochampally",
