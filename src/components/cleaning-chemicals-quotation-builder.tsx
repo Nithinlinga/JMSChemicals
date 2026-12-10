@@ -25,8 +25,11 @@ const initialRows: ChemicalRow[] = [
   { id: "chemical-8", name: "Odonil Cakes", quantity: "30", amount: "45", total: "1350" },
   { id: "chemical-9", name: "Zippers", quantity: "40", amount: "45", total: "1800" },
   { id: "chemical-10", name: "Toby spray", quantity: "50", amount: "120", total: "6000" },
-  { id: "chemical-11", name: "Washing Scrub", quantity: "30", amount: "25", total: "750" },
-  { id: "chemical-12", name: "Washing Scrub (steel)", quantity: "36", amount: "20", total: "720" },
+  { id: "chemical-11", name: "Washing Scrub", quantity: "30", amount: "20", total: "600" },
+  { id: "chemical-12", name: "Washing Scrub (steel)", quantity: "36", amount: "25", total: "900" },
+  { id: "chemical-13", name: "Coconut Brooms", quantity: "15", amount: "30", total: "450" },
+  { id: "chemical-14", name: "Wet Mops", quantity: "8", amount: "120", total: "960" },
+  { id: "chemical-15", name: "Dusting Clothes", quantity: "40", amount: "12", total: "480" },
 ];
 
 const company = {
@@ -240,25 +243,6 @@ export function CleaningChemicalsQuotationBuilder() {
               <p className="eyebrow">Cleaning Chemicals</p>
               <h2 id="chemical-quotation-heading">Editable item quotation</h2>
             </div>
-            <div className="chemical-quotation-actions">
-              <button
-                className="button button--outline"
-                type="button"
-                onClick={addRow}
-              >
-                <Plus size={16} aria-hidden="true" />
-                Add row
-              </button>
-              <button
-                className="button button--primary"
-                type="button"
-                onClick={downloadPdf}
-                disabled={isGenerating}
-              >
-                <Download size={17} aria-hidden="true" />
-                {isGenerating ? "Creating PDF…" : "Download PDF"}
-              </button>
-            </div>
           </div>
 
           <p className="chemical-quotation-help">
@@ -368,15 +352,25 @@ export function CleaningChemicalsQuotationBuilder() {
 
           <div className="chemical-quotation-footer">
             {message && <p className="quotation-message" role="status">{message}</p>}
-            <button
-              className="button button--primary"
-              type="button"
-              onClick={downloadPdf}
-              disabled={isGenerating}
-            >
-              <Download size={17} aria-hidden="true" />
-              {isGenerating ? "Creating PDF…" : "Download PDF"}
-            </button>
+            <div className="chemical-quotation-actions">
+              <button
+                className="button button--outline"
+                type="button"
+                onClick={addRow}
+              >
+                <Plus size={16} aria-hidden="true" />
+                Add row
+              </button>
+              <button
+                className="button button--primary"
+                type="button"
+                onClick={downloadPdf}
+                disabled={isGenerating}
+              >
+                <Download size={17} aria-hidden="true" />
+                {isGenerating ? "Creating PDF…" : "Download PDF"}
+              </button>
+            </div>
           </div>
         </section>
       </div>
