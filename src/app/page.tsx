@@ -21,12 +21,12 @@ import { site } from "@/config/site";
 
 export const metadata = {
   ...createPageMetadata(
-    "Manpower Services in Hyderabad & Medchal",
-    "Jamuna Manpower Services supplies security guards, supervisors, housekeeping staff and facility support for offices, hospitals, factories and apartments across Telangana.",
+    "Jamuna Manpower Services & JMS Chemicals in Hyderabad",
+    "Jamuna Manpower Services provides staffing, security and housekeeping in Hyderabad and Medchal. Request bulk cleaning supplies from JMS Chemicals.",
     "/",
   ),
   title: {
-    absolute: "Manpower Services in Hyderabad & Medchal | JMS",
+    absolute: "Jamuna Manpower Services & JMS Chemicals in Hyderabad",
   },
 };
 
@@ -62,7 +62,7 @@ const services = [
       "Purpose-matched cleaning and hygiene products for hospitality and institutional use.",
     icon: FlaskConical,
     number: "04",
-    badge: "Online ordering coming soon",
+    badge: "Bulk quotes available",
   },
   {
     title: "Medical Uniforms",
@@ -95,6 +95,18 @@ const trustItems = [
 export default function Home() {
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            name: site.name,
+            url: site.domain + "/",
+            publisher: { "@id": site.domain + "/#localbusiness" },
+          }).replace(/</g, "\\u003c"),
+        }}
+      />
       <section className="hero">
         <div className="container hero__grid">
           <div className="hero__copy">
@@ -110,10 +122,9 @@ export default function Home() {
             </h1>
             <p className="hero__tagline">{site.tagline}</p>
             <p className="hero__description">
-              End-to-end facility support, trained security personnel,
-              hospitality-grade cleaning chemicals and customized medical
-              uniforms for businesses across Telangana, with a primary focus
-              on Medchal, Hyderabad and Secunderabad.
+              We provide contract staff, housekeeping, security and medical uniforms
+              across Hyderabad, Medchal and Secunderabad. Request bulk cleaning
+              supplies from <Link href="/chemicals">JMS Chemicals</Link>.
             </p>
             <div className="hero__actions">
               <Link className="button button--primary" href="#inquiry">
@@ -158,7 +169,7 @@ export default function Home() {
               </div>
             </div>
             <div className="hero-showcase__badge">
-              <span>5</span>
+              <span>{services.length}</span>
               <small>core<br />solutions</small>
             </div>
             <div className="hero-showcase__service">

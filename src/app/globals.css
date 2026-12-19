@@ -3603,3 +3603,25 @@ textarea:focus-visible {
     break-inside: avoid;
   }
 }
+
+.hero__description a { color: var(--green-dark); font-weight: 700; text-decoration: underline; }
+
+.bulk-products, .tender-fields {
+  min-width: 0;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 13px;
+  color: var(--navy-deep);
+}
+.bulk-products legend, .tender-fields summary { font-weight: 700; }
+.tender-fields summary, .bulk-actions button { cursor: pointer; }
+.bulk-products .form-grid, .tender-fields .form-grid { margin-top: 12px; gap: 12px; }
+.bulk-products label, .tender-fields label { min-width: 0; font-size: 12px; }
+.bulk-products input, .tender-fields input { min-width: 0; background: white; }
+.bulk-actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 12px; }
+.bulk-actions p { width: 100%; }
+.bulk-actions a { color: var(--green-dark); font-weight: 700; text-decoration: underline; }
+.bulk-actions button { text-decoration: underline; }
+#bulk-inquiry, #quote, #inquiry { scroll-margin-top: 125px; }

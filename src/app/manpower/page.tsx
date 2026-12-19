@@ -2,7 +2,7 @@ import { ServicePage } from "@/components/service-page";
 import { createPageMetadata } from "@/config/seo";
 
 export const metadata = createPageMetadata(
-  "Manpower Services in Hyderabad & Medchal",
+  "Contract Manpower Supply in Hyderabad & Medchal",
   "Contract manpower and staff supply for offices, hospitals, factories and apartments in Hyderabad, Medchal and Telangana. Request a quote from Jamuna Manpower Services.",
   "/manpower",
 );
