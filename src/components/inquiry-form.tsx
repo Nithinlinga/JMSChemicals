@@ -3,7 +3,7 @@
 import { FormEvent, useState } from "react";
 import { createClient } from "@supabase/supabase-js";
 import { ArrowRight, CheckCircle2, LoaderCircle } from "lucide-react";
-import { site } from "@/config/site";
+import { getWhatsAppLink, site } from "@/config/site";
 
 const serviceOptions = [
   "Manpower Services",
@@ -49,6 +49,25 @@ function getInquiryError(value: unknown): string | undefined {
   ) {
     return value.error;
   }
+}
+
+function redirectToWhatsApp(values: InquiryValues) {
+  const message = [
+    "Hello JMS, my website inquiry could not be emailed. Please follow up with me:",
+    "",
+    `Name: ${values.full_name}`,
+    `Company / hospital: ${values.company_or_hospital_name || "Not provided"}`,
+    `Phone: ${values.phone_number}`,
+    `Email: ${values.email || "Not provided"}`,
+    `Location: ${values.location_area}`,
+    `Service: ${values.service_category}`,
+    `Estimated requirement: ${values.estimated_requirement || "Not provided"}`,
+    `Preferred contact: ${values.preferred_contact_mode}`,
+    "",
+    `Message: ${values.message || "Not provided"}`,
+  ].join("\n");
+
+  window.location.assign(getWhatsAppLink(message));
 }
 
 export function InquiryForm({
@@ -106,13 +125,15 @@ export function InquiryForm({
           "Could not send JMS inquiry email:",
           notificationError,
         );
-        setError(
-          "We could not email JMS right now. Please try again or contact JMS directly.",
-        );
+        redirectToWhatsApp(values);
         return;
       }
 
       if (!notificationResponse.ok || !isInquirySuccess(notificationResult)) {
+        if (notificationResponse.status >= 500) {
+          redirectToWhatsApp(values);
+          return;
+        }
         setError(
           getInquiryError(notificationResult) ??
             "We could not email JMS right now. Please contact JMS directly.",
@@ -314,8 +335,8 @@ export function InquiryForm({
         )}
       </button>
       <p className="form-note">
-        Your details are sent to the JMS team by email only to respond to this
-        inquiry.
+        Your details are emailed to JMS. If email delivery fails, WhatsApp opens
+        with a prefilled message for you to send.
       </p>
     </form>
   );

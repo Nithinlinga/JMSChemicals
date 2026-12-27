@@ -21,8 +21,8 @@ import { site } from "@/config/site";
 
 export const metadata = {
   ...createPageMetadata(
-    "Manpower Services in Hyderabad & Medchal",
-    "Jamuna Manpower Services supplies security guards, supervisors, housekeeping staff and facility support for offices, hospitals, factories and apartments across Telangana.",
+    "Jamuna Manpower Services & Chemicals in Telangana",
+    "Jamuna Manpower Services & Chemicals supports businesses across Telangana with contract manpower, housekeeping, security, cleaning chemicals and medical uniforms.",
     "/",
   ),
   title: {
@@ -32,7 +32,7 @@ export const metadata = {
 
 const services = [
   {
-    title: "Manpower Services",
+    title: "Manpower Services in Hyderabad",
     href: "/manpower",
     description:
       "Contract staff for security, housekeeping and site support requirements.",
