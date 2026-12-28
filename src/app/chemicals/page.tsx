@@ -13,8 +13,8 @@ import { createPageMetadata } from "@/config/seo";
 import { getWhatsAppLink } from "@/config/site";
 
 export const metadata = createPageMetadata(
-  "Cleaning Chemicals Supplier in Hyderabad & Medchal",
-  "Bulk cleaning chemicals and housekeeping supplies in Hyderabad, Medchal and across Telangana. Enquire about phenyl, toilet cleaners, air fresheners and brooms.",
+  "JMS Chemicals – Bulk Cleaning Supplies in Hyderabad",
+  "Request bulk rates from JMS Chemicals for phenyl, floor cleaners, disinfectants and housekeeping supplies in Hyderabad, Medchal and Secunderabad.",
   "/chemicals",
 );
 
@@ -87,7 +87,7 @@ export default function ChemicalsPage() {
         <div className="container service-hero__grid">
           <div className="service-hero__copy">
             <p className="eyebrow">Cleaning chemicals supplier in Hyderabad</p>
-            <h1>Cleaning chemicals and housekeeping supplies.</h1>
+            <h1>JMS Chemicals for cleaning and housekeeping supplies</h1>
             <p className="service-hero__subtitle">
               Bulk cleaning products for hospitals, offices and institutions.
             </p>
@@ -172,10 +172,10 @@ export default function ChemicalsPage() {
               <FlaskConical size={25} aria-hidden="true" />
             </span>
             <p className="eyebrow eyebrow--light">For B2B buyers</p>
-            <h2>Online chemical ordering — coming soon!</h2>
+            <h2>Need a recurring delivery?</h2>
             <p>
-              Online checkout is being prepared. For now, ask us about product
-              availability and bulk rates directly.
+              Share your monthly quantities and delivery area. Ask about pack sizes,
+              availability and delivery charges.
             </p>
             <a
               className="button button--whatsapp"
@@ -185,7 +185,7 @@ export default function ChemicalsPage() {
               target="_blank"
               rel="noreferrer"
             >
-              Inquire bulk rates on WhatsApp{" "}
+              Ask on WhatsApp{" "}
               <ArrowRight size={17} aria-hidden="true" />
             </a>
           </div>
@@ -203,10 +203,10 @@ export default function ChemicalsPage() {
         <div className="container quote-layout">
           <div className="quote-copy">
             <p className="eyebrow">Bulk chemical inquiry</p>
-            <h2>Tell us about your cleaning needs.</h2>
+            <h2>Request a bulk quote</h2>
             <p>
-              Share the product category, site location and approximate
-              quantity. We&apos;ll help you find the right next step.
+              Add phenyl, floor cleaners, disinfectants or cleaning tools to one list.
+              Send the list on WhatsApp or complete the form for a callback.
             </p>
           </div>
           <div className="quote-card">

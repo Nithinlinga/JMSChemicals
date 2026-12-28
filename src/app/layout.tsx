@@ -23,7 +23,10 @@ export const metadata: Metadata = {
     ],
   },
   verification: {
-    google: "Vx3LZc1FpZaMXvxzWcn9IFIKxt8Bt_fcXhnm42NW6aQ",
+    google: [
+      "Vx3LZc1FpZaMXvxzWcn9IFIKxt8Bt_fcXhnm42NW6aQ",
+      "Yos1l2ptZbDH1eyvtuPa0E8_-8_4FTpyYS_Zjy3VcXU",
+    ],
   },
   alternates: {
     canonical: "/",
