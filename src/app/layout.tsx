@@ -13,6 +13,15 @@ export const metadata: Metadata = {
   },
   description:
     "Jamuna Manpower Services supplies contract staff, housekeeping, security, cleaning supplies and medical uniforms to businesses across Telangana, with a focus on Hyderabad, Medchal and Secunderabad.",
+  icons: {
+    icon: [
+      {
+        url: "/favicon.png",
+        sizes: "96x96",
+        type: "image/png",
+      },
+    ],
+  },
   verification: {
     google: [
       "Vx3LZc1FpZaMXvxzWcn9IFIKxt8Bt_fcXhnm42NW6aQ",
@@ -55,6 +64,15 @@ export const metadata: Metadata = {
     description: site.tagline,
     images: ["/opengraph-image"],
   },
+};
+
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${site.domain}/#website`,
+  url: site.domain,
+  name: site.name,
+  alternateName: site.shortName,
 };
 
 const localBusinessSchema = {
@@ -104,6 +122,12 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(localBusinessSchema).replace(/</g, "\\u003c"),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteSchema).replace(/</g, "\\u003c"),
           }}
         />
         <SiteHeader />

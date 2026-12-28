@@ -11,7 +11,7 @@ export default function ManpowerPage() {
   return (
     <ServicePage
       eyebrow="Manpower services in Hyderabad"
-      title="Contract manpower for businesses and institutions."
+      title="Manpower services in Hyderabad & Medchal"
       subtitle="Staffing support for offices, hospitals, factories and apartments"
       description="Jamuna Manpower Services supplies people for security, housekeeping and other site requirements. Tell us the roles, number of workers, working hours and location you need covered to discuss a manpower quote."
       defaultService="Manpower Services"
