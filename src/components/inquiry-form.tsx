@@ -4,7 +4,6 @@ import { FormEvent, useState } from "react";
 import { createClient } from "@supabase/supabase-js";
 import { ArrowRight, CheckCircle2, LoaderCircle } from "lucide-react";
 import { BulkProducts } from "./bulk-products";
-import { site } from "@/config/site";
 import { getWhatsAppLink, site } from "@/config/site";
 
 const serviceOptions = [
